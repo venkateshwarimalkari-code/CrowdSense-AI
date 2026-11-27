@@ -121,6 +121,7 @@ ai crowd/
 │   ├── index.html
 │   ├── package.json
 │   └── vite.config.ts
+├── screenshots/                  # Project UI screenshots
 └── README.md
 ```
 
@@ -209,13 +210,42 @@ The computer-vision pipeline in `backend/ai/cv_analyzer.py` (`OpenCVHybridAnalyz
 
 ---
 
-## Screenshots Section
+## Project Screenshots
 
-Run the application locally and capture screenshots for documentation in `docs/screenshots/`:
-- `01-overview-dashboard.png` — Minimalist Overview with KPIs, Trend Chart, and Venue Map
-- `02-live-monitoring-cv.png` — Camera Grid with OpenCV Bounding Boxes & Density Heatmap
-- `03-crowd-analytics.png` — Zone Capacity Matrix and Historical Trajectory
-- `04-risk-and-alerts.png` — Risk Detections & Alert Workflow
+### Overview Dashboard
+Real-time crowd telemetry, 6 operational KPI cards, crowd density trend chart, and interactive monitored venue map.
+
+![CrowdSense AI Overview Dashboard](screenshots/Screenshot%202026-11-27%20225229.png)
+
+### Live Monitoring & AI Video Analysis
+OpenCV HOG + MOG2 people detection, Farneback optical flow vectors, spatial crowd density heatmap, and frame-by-frame people count timeline.
+
+![Live Monitoring and AI Video Analysis](screenshots/Screenshot%202026-11-27%20224814.png)
+
+### Crowd Analytics
+Live zone density heat matrix with persons/m² metrics, capacity utilization tracking, and per-zone historical occupancy trajectories.
+
+![Crowd Analytics Matrix and Zone Trends](screenshots/Screenshot%202026-11-27%20224858.png)
+
+### Risk Detection
+Tiered risk classifications (Low to Critical), abnormal movement detections, confidence scores, supporting metrics, and recommended steward actions.
+
+![Abnormal Movement and Risk Detection](screenshots/Screenshot%202026-11-27%20224938.png)
+
+### Alerts & Notifications
+Automated threshold warnings with severity/status/date filtering and one-click Acknowledge and Resolve operator workflows.
+
+![Safety Alerts and Notifications Workflow](screenshots/Screenshot%202026-11-27%20225030.png)
+
+### Event & Zone Management
+Multi-event lifecycle cards (Active, Scheduled, Completed), event context switching, and configurable monitoring zone capacities.
+
+![Event and Monitoring Zone Management](screenshots/Screenshot%202026-11-27%20225107.png)
+
+### Reports & Insights
+Safety Performance Score, peak crowd density, historical monitoring trend, risk distribution summary, and downloadable CSV / PDF safety reports.
+
+![Reports and Historical Insights](screenshots/Screenshot%202026-11-27%20225151.png)
 
 ---
 
