@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #F8F7F4;
+    --bg-surface: #FFFFFC;
+    --bg-subtle: #F2F0EB;
+    --border-hairline: #E6E3DC;
+    --ink-primary: #1F201D;
+    --ink-secondary: #63625C;
+    --ink-muted: #918F87;
+    --sage: #5A7665;
+    --sage-soft: #EBF1ED;
+    --blue: #64829E;
+    --blue-soft: #ECF1F6;
+    --teal: #4A7876;
+    --teal-soft: #E8F1F0;
+    --amber: #B57A28;
+    --amber-soft: #FBF5E8;
+    --orange: #BE5D2C;
+    --orange-soft: #FCF0EA;
+    --red: #B34242;
+    --red-soft: #FBECEC;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    letter-spacing: -0.01em;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle minimalist scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #DCD8CE;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C4BFB3;
+}
